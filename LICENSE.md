@@ -1,4 +1,4 @@
-# 
+# Enhance 1Password for PC | 1Password for Windows with secure Plugin for 1Password for PC | 1Password for Windows - folders and data-breach-alerts, the #1 plugin. Includes folders
 
 
 
